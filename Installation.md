@@ -1,9 +1,9 @@
 # CVVCalendarSync Installation Guide
 
 ## Prerequisites
-- ![Python](https://www.python.org/static/community_logos/python-logo.png) Python 3.6 or higher
-- ![Google Cloud](https://cloud.google.com/images/social-icon-google-cloud-1200-630.png) Google account
-- ![ClasseViva](https://www.spaggiari.eu/portale/vivifamiglia/images/logo_classeviva.png) Access to ClasseViva account
+- Python 3.6 or higher
+- Google account
+- Access to ClasseViva account
 
 ## Step 1: Clone the Repository
 
