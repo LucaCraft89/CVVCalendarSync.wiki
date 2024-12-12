@@ -81,6 +81,16 @@ Run the script to sync your ClasseViva agenda with Google Calendar:
 python CVVCalendarSync.py
 ```
 
+# Docker
+## Prerequisites
+- Docker with compose https://docs.docker.com/engine/install/
+
+## Step 6: Create and Run Cantainer
+```bash
+docker compose up -d
+```
+NOTE: Logs are not yet implemented
+
 ## Troubleshooting
 
 If you encounter any issues, please check the error messages and ensure that all configurations are correct. You can also refer to the [Google Calendar API documentation](https://developers.google.com/calendar) for more details.
