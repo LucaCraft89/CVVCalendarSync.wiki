@@ -85,7 +85,7 @@ python CVVCalendarSync.py
 ## Prerequisites
 - Docker with compose https://docs.docker.com/engine/install/
 
-## Step 6: Create and Run Cantainer
+## Step 6: Create and Run Container
 ```bash
 docker compose up -d
 ```
