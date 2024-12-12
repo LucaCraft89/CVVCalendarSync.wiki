@@ -2,9 +2,9 @@
 
 ## Prerequisites
 
-- Python 3.6 or higher
-- Google Cloud Platform account
-- Access to ClasseViva account
+- ![Python](https://img.shields.io/badge/Python-3.6%2B-blue) Python 3.6 or higher
+- ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Account-blue) Google account
+- ![ClasseViva](https://img.shields.io/badge/ClasseViva-Account-blue) Access to ClasseViva account
 
 ## Step 1: Clone the Repository
 
