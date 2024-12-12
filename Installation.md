@@ -10,7 +10,7 @@
 First, clone the repository to your local machine:
 
 ```bash
-git clone https://github.com/yourusername/CVVCalendarSync.git
+git clone https://github.com/LucaCraft89/CVVCalendarSync.git
 cd CVVCalendarSync
 ```
 
